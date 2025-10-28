@@ -1,0 +1,18 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s;
+}
+
+footer {
+    font-size: 0.9rem;
+    color: #aaa;
+}
